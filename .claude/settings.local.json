@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(apt-get install *)",
+      "Bash(echo \"112233Ming\")",
+      "Bash(sshpass -f /tmp/sshpwd.txt ssh -o StrictHostKeyChecking=no root@47.238.232.106 \"echo 'CONNECTED'\")",
+      "Bash(rm -f /tmp/sshpwd.txt)",
+      "Bash(pip3 list *)",
+      "Bash(python3 -c \"import pexpect\")",
+      "Read(//c/Users/ming/.ssh/**)",
+      "Bash(ssh-keygen -t rsa -b 4096 -f ~/.ssh/id_rsa -N \"\" -q)",
+      "Read(//tmp/**)",
+      "Bash(node F:/MVPN/server-setup.js)",
+      "Bash(cp F:/MVPN/server-setup.js /tmp/sshsetup/)",
+      "Bash(node server-setup.js)",
+      "Bash(cp F:/MVPN/debug-db.js /tmp/sshsetup/)",
+      "Bash(node debug-db.js)",
+      "Bash(cp F:/MVPN/verify-config.js /tmp/sshsetup/)",
+      "Bash(node verify-config.js)",
+      "Bash(cp F:/MVPN/api-add-inbound.js /tmp/sshsetup/)",
+      "Bash(node api-add-inbound.js)"
+    ]
+  }
+}
